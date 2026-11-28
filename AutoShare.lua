@@ -170,8 +170,8 @@ local function AS_OnEvent(self, event, ...)
 	elseif event == EVENTS.QUEST_ACCEPTED then
 		AS_HandleQuestAccepted(...);
 	elseif event == EVENTS.CHAT_MSG_ADDON then
-		local prefix, message = ...;
-		if prefix == AS_PREFIX then
+		local prefix, message, channel = ...;
+		if prefix == AS_PREFIX and (channel == "PARTY" or channel == "RAID") then
 			local questID = tonumber(message);
 			if questID and questID > 0 then
 				sharedQuestAnnouncements[questID] = GetTime() + AS_ANNOUNCEMENT_TIMEOUT;
