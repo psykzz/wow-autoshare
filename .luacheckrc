@@ -53,6 +53,7 @@ read_globals = {
     "InCombatLockdown",
     "InterfaceOptionsFrame_OpenToCategory",
     "IsInGroup",
+    "IsInRaid",
     "IsInInstance",
     "IsUsableSpell",
     "KuiNameplates",
@@ -90,6 +91,8 @@ read_globals = {
     "QuestLogPushQuest",
     "GetQuestLogPushable",
     "SelectQuestLogEntry",
+    "RegisterAddonMessagePrefix",
+    "SendAddonMessage",
     "DEFAULT_CHAT_FRAME",
     "strupper",
 }
