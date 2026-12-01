@@ -17,6 +17,7 @@ read_globals = {
     "AuraUtil",
     "BOSS_DEBUFF_SIZE_INCREASE",
     "BUFF_STACKS_OVERFLOW",
+    "C_ChatInfo",
     "C_NamePlate",
     "C_QuestLog",
     "C_Timer",
