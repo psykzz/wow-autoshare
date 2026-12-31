@@ -4,6 +4,7 @@
 ## Author: PsyKzz
 ## Version: @project-version@
 ## X-Curse-Project-ID: 102603
+## SavedVariables: AutoShareDB
 
 ## X-Category: Quests
 ## Category: Quests
@@ -11,3 +12,7 @@
 ## IconTexture: Interface\Icons\INV_Misc_Note_01
 
 AutoShare.lua
+Utils.lua
+Core.lua
+Events.lua
+Settings.lua
