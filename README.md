@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.png" alt="AutoShare logo" width="256" height="256">
+</p>
+
 # AutoShare
 
 Automatically shares newly accepted quests with party members when a quest
